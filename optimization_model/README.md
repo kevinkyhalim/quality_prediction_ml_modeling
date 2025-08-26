@@ -1,0 +1,4 @@
+# Optimization Algorithm
+To improve the yield of high-quality IMUs, the assembly process was framed as an optimization problem.
+- **Set Packing Problem**: The challenge of selecting the best combination of X, Y, and Z gyroscope components to assemble the maximum number of high-quality IMUs without reusing any component was modeled as a set packing problem.
+    - Greedy Algorithm: A greedy algorithm was proposed and used to iteratively select the component combination that conflicts with the fewest other potential combinations, thereby maximizing the total number of non-conflicting, high-quality assemblies.
